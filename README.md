@@ -16,7 +16,7 @@
 - 2nd-year B.Tech Computer Science student at **IET-DAVV, Indore**
 - Focused on **Java development** and strong **DSA** fundamentals
 - Building understanding of **system design** and scalable applications
-- Currently expanding into **DevOps** practices and exploring **AI/ML**
+- Interested in **DevOps** and **AI/ML**, with a strong willingness to continuously learn and explore emerging technologies
 - Open to internships and opportunities where I can contribute and grow
 
 ---
